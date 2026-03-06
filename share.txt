@@ -1,0 +1,10 @@
+This file is created to test Git version control.
+
+Git is used to track changes in files and manage project versions.
+This file is added to the repository to practice Git commands like add, commit, push, and pull.
+
+Repository: GitHub Project Repository
+Purpose: Learning Git and GitHub operations.
+
+Author: Vismaya
+Date: 06-03-2026
